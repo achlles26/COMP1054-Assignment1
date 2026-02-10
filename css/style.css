@@ -1,0 +1,79 @@
+html {
+    background-image: url("../imgs/back.jpg");
+    background-size: cover;
+    background-position: fixed;
+}
+
+a, ul{
+
+    text-decoration: none;
+    list-style:none;
+    color: black;
+}
+
+p, li {
+
+    font-family: "Playwrite NZ Basic Guides", cursive;
+    line-height: 2;
+
+}
+
+h1, h2 {
+
+    font-family: "Anton", sans-serif;
+}
+
+body {
+
+    display: grid;
+    grid-template-areas: "Header Header"
+                         "Section Main"
+                         "Footer Footer";
+    width: 80%;
+    height: auto;
+    margin: auto;
+}
+
+header {
+
+    grid-area: Header;
+    background-color: gray;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+section {
+
+    grid-area: Section;
+    background-color: lightgray;
+    display: flex;
+    flex-direction: column;
+    opacity: 0.8;
+}
+
+main {
+
+    grid-area: Main;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+}
+
+main > img {
+
+    width: 40vw;
+    height:auto;
+}
+
+footer {
+
+    grid-area: Footer;
+    background-color: gray;
+    display: flex;
+}
+
+header, section, main, footer {
+
+    padding: 4rem;
+}
